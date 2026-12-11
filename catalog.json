@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-06T23:13:54.810067+00:00",
+  "generatedAt": "2026-12-11T02:50:17Z",
   "apps": [
     {
       "packageName": "com.workhours.invoice",
@@ -60,6 +60,16 @@
       "updatedAt": "2026-10-06T23:13:54.810067+00:00",
       "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.reidhill.rentaldeck-0.4.4.apk",
       "sha256": "14141dd9a3a484e428cee1bf7d3bc4e49233c04c5e0179185eae5e34ea005beb",
+      "featured": true
+    },
+    {
+      "packageName": "app.riftremote",
+      "name": "Rift Remote",
+      "description": "Control your League client from Android over home Wi-Fi: queue, accept, pick and ban, teammate swaps, existing rune pages and summoner spells. Requires the Windows companion and the app kept open. Initial build; live-client verification is pending.",
+      "version": "0.1.0",
+      "updatedAt": "2026-12-11T02:50:17Z",
+      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/app.riftremote-0.1.0.apk",
+      "sha256": "ea0867b60c740cd11c6958ce8de678b301bb43d917e940deacef198ea59c851c",
       "featured": true
     }
   ]
