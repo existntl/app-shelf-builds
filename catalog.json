@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:05:35Z",
+  "generatedAt": "2026-12-24T08:18:15Z",
   "apps": [
     {
       "packageName": "com.workhours.invoice",
@@ -75,11 +75,11 @@
     {
       "packageName": "com.existntl.roomform",
       "name": "Roomform",
-      "description": "Fixes the Web page not available error on startup. The planner now opens directly from local app files. Update in place to keep your saved layouts.",
-      "version": "1.0.1",
-      "updatedAt": "2026-12-24T08:05:35Z",
-      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.1.apk",
-      "sha256": "784ba35260f39d7e594ec47bb01c25af46ce9d4f43bd5a7565eadde13dffc13b",
+      "description": "Choose plan units, set a default for new furniture and edit each piece in its own units. Supports inches, feet and inches, decimal feet, centimetres and metres.",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-24T08:18:15Z",
+      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.2.apk",
+      "sha256": "395467b36b5dfe93ef7f318ad7a27dc53b7ae8e83f8640b575d8c896df84c2e1",
       "featured": true
     }
   ]
