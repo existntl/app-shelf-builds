@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:18:15Z",
+  "generatedAt": "2026-12-24T08:57:02Z",
   "apps": [
     {
       "packageName": "com.workhours.invoice",
@@ -75,11 +75,11 @@
     {
       "packageName": "com.existntl.roomform",
       "name": "Roomform",
-      "description": "Choose plan units, set a default for new furniture and edit each piece in its own units. Supports inches, feet and inches, decimal feet, centimetres and metres.",
-      "version": "1.0.2",
-      "updatedAt": "2026-12-24T08:18:15Z",
-      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.2.apk",
-      "sha256": "395467b36b5dfe93ef7f318ad7a27dc53b7ae8e83f8640b575d8c896df84c2e1",
+      "description": "Select furniture in 2D or 3D and tap Delete beside the zoom controls. Undo restores the piece. Imported models stay in your library.",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-24T08:57:02Z",
+      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.3.apk",
+      "sha256": "84749a1f6f0d8fe128ef365e43f334e8ed4ec0e97d75bba4d7c08a9f827548cb",
       "featured": true
     }
   ]
