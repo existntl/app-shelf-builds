@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:57:02Z",
+  "generatedAt": "2026-12-24T09:07:55Z",
   "apps": [
     {
       "packageName": "com.workhours.invoice",
@@ -75,11 +75,11 @@
     {
       "packageName": "com.existntl.roomform",
       "name": "Roomform",
-      "description": "Select furniture in 2D or 3D and tap Delete beside the zoom controls. Undo restores the piece. Imported models stay in your library.",
-      "version": "1.0.3",
-      "updatedAt": "2026-12-24T08:57:02Z",
-      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.3.apk",
-      "sha256": "84749a1f6f0d8fe128ef365e43f334e8ed4ec0e97d75bba4d7c08a9f827548cb",
+      "description": "Fixes gaps where the closet walls meet the den partition in 2D and 3D. Existing layouts pick up the fix automatically.",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-24T09:07:55Z",
+      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.4.apk",
+      "sha256": "9a4601cd05d7277a15629e237e74d5722be3190a1abd4100f2227c3f034dc1da",
       "featured": true
     }
   ]
