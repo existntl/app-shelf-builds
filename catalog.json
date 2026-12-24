@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:01:14Z",
+  "generatedAt": "2026-12-24T08:05:35Z",
   "apps": [
     {
       "packageName": "com.workhours.invoice",
@@ -75,11 +75,11 @@
     {
       "packageName": "com.existntl.roomform",
       "name": "Roomform",
-      "description": "Offline 2D and 3D room planner. Pinch to zoom, drag furniture, check fit, and import photos or GLB models. Use Save and Open to move layouts between devices. Requires a recent Android System WebView.",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-24T08:01:14Z",
-      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.0.apk",
-      "sha256": "f0bfee5f649d892ba56687d20995d6c13b5b0ca0be2c46347608530f598c25da",
+      "description": "Fixes the Web page not available error on startup. The planner now opens directly from local app files. Update in place to keep your saved layouts.",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-24T08:05:35Z",
+      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.1.apk",
+      "sha256": "784ba35260f39d7e594ec47bb01c25af46ce9d4f43bd5a7565eadde13dffc13b",
       "featured": true
     }
   ]
