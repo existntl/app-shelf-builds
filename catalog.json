@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T09:07:55Z",
+  "generatedAt": "2026-12-25T04:39:39Z",
   "apps": [
     {
       "packageName": "com.workhours.invoice",
@@ -75,11 +75,11 @@
     {
       "packageName": "com.existntl.roomform",
       "name": "Roomform",
-      "description": "Fixes gaps where the closet walls meet the den partition in 2D and 3D. Existing layouts pick up the fix automatically.",
-      "version": "1.0.4",
-      "updatedAt": "2026-12-24T09:07:55Z",
-      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.4.apk",
-      "sha256": "9a4601cd05d7277a15629e237e74d5722be3190a1abd4100f2227c3f034dc1da",
+      "description": "Import a ZIP of GLB models straight into My models. Open one collection to choose a finish and layout. Only your chosen piece goes in the room.",
+      "version": "1.0.5",
+      "updatedAt": "2026-12-25T04:39:39Z",
+      "downloadUrl": "https://raw.githubusercontent.com/existntl/app-shelf-builds/main/release-assets/com.existntl.roomform-1.0.5.apk",
+      "sha256": "81a6070b265f362d2c29b491c300ab768eac85a578c3fc1b545ecb412a16b95b",
       "featured": true
     }
   ]
